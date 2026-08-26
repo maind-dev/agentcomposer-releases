@@ -45,6 +45,16 @@ Windows-Code-Signatur:
 
 Releases sind als **Pre-Release** markiert, solange das so ist.
 
+## Lizenz
+
+Die Builds sind **proprietär** (kein Open Source). Download und Nutzung
+gemäß [LICENSE](./LICENSE) (AgentComposer End User License) und den
+[MAIND Terms of Service](https://maind.dev/terms).
+
+AgentComposer basiert auf Microsofts „Code - OSS" (MIT); die
+Open-Source-Attributionen liegen im App-Bundle (`ThirdPartyNotices.txt`)
+und bleiben von der End User License unberührt.
+
 ## Fehler melden
 
 Issues bitte im Produkt-Repo, nicht hier — hier liegen nur Dateien.
