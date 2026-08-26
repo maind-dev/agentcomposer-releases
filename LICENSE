@@ -1,0 +1,29 @@
+AgentComposer End User License (Beta)
+
+Copyright (c) 2026 MAIND, Inc. All rights reserved.
+
+AgentComposer is proprietary software of MAIND, Inc. It is NOT open
+source.
+
+Subject to these terms, MAIND, Inc. grants you a personal, non-exclusive,
+non-transferable, revocable license to download, install, and use the
+AgentComposer builds published in this repository, for evaluation and for
+use in connection with the MAIND service (https://maind.dev), under the
+MAIND Terms of Service (https://maind.dev/terms).
+
+You may not redistribute, mirror, sell, rent, sublicense, modify, or
+create derivative works of these builds, and you may not reverse engineer
+them, except to the extent a mandatory provision of applicable law
+permits such acts.
+
+Open-source components: AgentComposer is built from Microsoft's
+"Code - OSS" project (MIT License, Copyright (c) Microsoft Corporation)
+and bundles further open-source components. Their license texts and
+third-party notices are included inside the application bundle
+(ThirdPartyNotices.txt) and remain unaffected by this license — nothing
+in this document restricts the rights those licenses grant you for those
+components.
+
+Beta software: provided "AS IS", without warranty of any kind. The
+warranty disclaimers and limitations of liability of the MAIND Terms of
+Service apply.
